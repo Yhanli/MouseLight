@@ -37,18 +37,19 @@ This is an extended version of **Mouse Light** by **Dnikolas991** (https://githu
 	<!--Tag, can be set multiple times-->
 	<Tag Value="Code Mod" />
 	<!--Link to the forum post where the mod can be discussed-->
-	<ForumLink Value="" />
+	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/release-better-cursor-light-a-soft-light-under-your-cursor-so-you-can-see-what-youre-building-at-night-and-in-building-shadows.1952415/" />
 	<!--Version of the mod-->
-	<ModVersion Value="1.0.0" />
+	<ModVersion Value="1.0.1" />
 	<!--Recommended version of the base game to use the mod-->
-	<GameVersion Value="1.6.*" />
+	<GameVersion Value="1.7.*" />
 	<!--Dependency for the mod, can be set multiple times-->
 	<Dependency Id="" />
 	<!--Required DLC, can be set multiple times. Supported values are "Landmark Buildings", "San Fransisco Set", "Beach Properties", "Urban Promenades", "Modern Architecture"-->
 	<RequiredDLC Value="" />
 	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
 	<ChangeLog>
-First release of Better Cursor Light: daytime lighting, light distance, warm tone, 0-255 colors, optional reflections and a wider intensity range.
+1.0.1: Rebuilt and checked for game 1.7. No other changes.
+1.0.0: First release of Better Cursor Light: daytime lighting, light distance, warm tone, 0-255 colors, optional reflections and a wider intensity range.
 	</ChangeLog>
 	<!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme"-->
 	<ExternalLink Type="github" Url="https://github.com/Yhanli/MouseLight" />
